@@ -50,7 +50,7 @@ jobs:
             chore
             revert
           requireScope: false
-          subjectPattern: ^.{1,80}$
+          # Sin límite de largo del título (2026-12-04): solo el tipo, que usa el changelog.
 
   secretos:
     runs-on: ubuntu-latest

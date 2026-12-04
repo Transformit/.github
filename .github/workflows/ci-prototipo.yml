@@ -75,9 +75,6 @@ on:
       e2e:
         type: boolean
         default: false
-      titulo-max:
-        type: number
-        default: 80
 
 permissions:
   contents: read
@@ -111,8 +108,8 @@ jobs:
             ci
             chore
             revert
+          # Solo el tipo (lo usa el changelog); sin límite de largo (2026-12-04: no aportaba y frenaba PRs).
           requireScope: false
-          subjectPattern: ^.{1,${{ inputs.titulo-max }}}$
 
   secretos:
     runs-on: ubuntu-latest
